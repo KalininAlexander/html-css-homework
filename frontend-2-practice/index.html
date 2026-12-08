@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дата и время | Барбершоп «Север»</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="booking">
+    <header class="masthead">
+      <span class="brand">СЕВЕР</span>
+      <span class="business">БАРБЕРШОП</span>
+    </header>
+    <main class="content">
+      <p class="step">Шаг 3 из 5</p>
+      <h1 class="title">Дата и время</h1>
+      <form class="appointment" id="appointment">
+        <fieldset class="calendar">
+          <legend class="visually-hidden">Выберите день</legend>
+          <div class="month-navigation">
+            <button type="button" class="month-button" id="previous-month" aria-label="Предыдущий месяц">‹</button>
+            <p class="month" id="month" aria-live="polite"></p>
+            <button type="button" class="month-button" id="next-month" aria-label="Следующий месяц">›</button>
+          </div>
+          <div class="weekdays" aria-hidden="true">
+            <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+          </div>
+          <div class="days" id="days"></div>
+        </fieldset>
+        <fieldset class="availability">
+          <legend class="visually-hidden">Выберите время</legend>
+          <p class="selected-day" id="selected-day"></p>
+          <div class="times" id="times"></div>
+          <p class="no-times" id="no-times" hidden>На этот день свободных слотов нет. Выберите другую дату.</p>
+        </fieldset>
+      </form>
+    </main>
+    <footer class="actions">
+      <output class="summary" form="appointment" id="summary" aria-live="polite" aria-atomic="true"></output>
+      <output class="feedback" form="appointment" id="feedback" aria-live="polite"></output>
+      <button class="continue" type="submit" form="appointment" disabled>Продолжить</button>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
