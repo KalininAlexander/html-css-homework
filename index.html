@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дата и время | Барбершоп «Север»</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="booking.js" defer></script>
+</head>
+<body>
+  <div class="booking">
+    <header class="masthead">
+      <span class="brand">СЕВЕР</span>
+      <span class="business">БАРБЕРШОП</span>
+    </header>
+    <main class="content">
+      <p class="step">Шаг 3 из 5</p>
+      <h1 class="title">Дата и время</h1>
+      <form class="appointment" id="appointment">
+        <fieldset class="calendar">
+          <legend class="visually-hidden">Выберите день</legend>
+          <p class="month">Февраль 2027</p>
+          <div class="days">
+            <label class="choice"><input class="visually-hidden" type="radio" name="day" value="9"><span>9</span></label>
+            <label class="choice"><input class="visually-hidden" type="radio" name="day" value="10"><span>10</span></label>
+            <label class="choice"><input class="visually-hidden" type="radio" name="day" value="11"><span>11</span></label>
+            <label class="choice"><input class="visually-hidden" type="radio" name="day" value="12"><span>12</span></label>
+            <label class="choice"><input class="visually-hidden" type="radio" name="day" value="13" checked><span>13</span></label>
+            <label class="choice"><input class="visually-hidden" type="radio" name="day" value="14"><span>14</span></label>
+            <label class="choice"><input class="visually-hidden" type="radio" name="day" value="15"><span>15</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="availability">
+          <legend class="visually-hidden">Выберите время</legend>
+          <p class="selected-day" id="selected-day" aria-live="polite">13 февраля</p>
+          <div class="times">
+            <label class="choice slot">
+              <input class="visually-hidden" type="radio" name="time" value="14:30" checked>
+              <span>14:30 <small></small></span>
+            </label>
+            <label class="choice slot">
+              <input class="visually-hidden" type="radio" name="time" value="16:00">
+              <span>16:00 <small></small></span>
+            </label>
+          </div>
+        </fieldset>
+      </form>
+    </main>
+    <footer class="actions">
+      <output class="feedback" form="appointment" id="feedback" aria-live="polite"></output>
+      <button class="continue" type="submit" form="appointment">Продолжить</button>
+    </footer>
+  </div>
+</body>
+</html>
